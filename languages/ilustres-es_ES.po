@@ -1,0 +1,637 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Ilustres 1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ilustres\n"
+"POT-Creation-Date: 2024-01-01 12:00+0100\n"
+"PO-Revision-Date: 2026-05-24 15:42+0200\n"
+"Last-Translator: \n"
+"Language-Team: Español\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.9\n"
+"X-Loco-Version: 2.8.4; wp-7.0; php-8.2.30\n"
+
+#: includes/class-ilustres-cpt.php:14
+msgid "Add new"
+msgstr "Añadir nuevo"
+
+# includes/class-ilustres-cpt.php:
+#: includes/class-ilustres-cpt.php:55
+msgid "Add New Category"
+msgstr "Añadir nueva categoría"
+
+# includes/class-ilustres-cpt.php:15
+#: includes/class-ilustres-cpt.php:15
+msgid "Add new illustrious"
+msgstr "Añadir nuevo ilustre"
+
+# includes/class-ilustres-cpt.php:
+#: includes/class-ilustres-cpt.php:78
+msgid "Add New Tag"
+msgstr "Añadir nueva etiqueta"
+
+# includes/class-ilustres-cpt.php:50
+#: includes/class-ilustres-cpt.php:50 includes/class-ilustres-exporter.php:41
+msgid "All categories"
+msgstr "Todas las categorías"
+
+# includes/class-ilustres-cpt.php:
+#: includes/class-ilustres-cpt.php:75
+msgid "All tags"
+msgstr "Todas las etiquetas"
+
+# includes/class-ilustres-settings.php
+#: includes/class-ilustres-settings.php:164
+msgid "Available parameters"
+msgstr "Parámetros disponibles"
+
+#: includes/class-ilustres-settings.php:131
+msgid "Available Shortcodes"
+msgstr "Shortcodes disponibles"
+
+# includes/single-ilustre.php
+#: templates/single-ilustre.php:73
+msgid "Back to list"
+msgstr "Volver al listado"
+
+# includes/class-ilustres-settings.php
+#: includes/class-ilustres-settings.php:134
+msgid "Basic shortcode"
+msgstr "Shortcode básico"
+
+# includes/class-ilustres-exporter.php:
+#: includes/class-ilustres-exporter.php:108 templates/single-ilustre.php:44
+msgid "Birthplace"
+msgstr "Lugar de nacimiento"
+
+# includes/class-ilustres-cpt.php:
+#: includes/class-ilustres-cpt.php:47 includes/class-ilustres-cpt.php:57
+#: includes/class-ilustres-exporter.php:112 templates/single-ilustre.php:53
+msgid "Categories"
+msgstr "Categorías"
+
+#: includes/class-ilustres-cpt.php:48
+#: includes/class-ilustres-dashboard-widget.php:203
+msgid "Category"
+msgstr "Categoría"
+
+# includes/class-ilustres-settings.php
+#: includes/class-ilustres-settings.php:168
+msgid "Category slug to filter by"
+msgstr "Slug de la categoría para filtrar"
+
+# includes/class-ilustres-dashboard-widget.php:
+#: includes/class-ilustres-dashboard-widget.php:225
+#| msgid "Cities "
+msgid "Cities"
+msgstr "Población"
+
+#: includes/class-ilustres-dashboard-widget.php:221
+msgid "Cities with most illustrious"
+msgstr "Ciudades con más ilustres"
+
+# includes/class-ilustres-settings.php
+#: includes/class-ilustres-settings.php:113
+#: includes/class-ilustres-settings.php:114
+#: includes/class-ilustres-settings.php:115
+#: includes/class-ilustres-settings.php:116
+#: includes/class-ilustres-settings.php:117
+msgid "columns"
+msgstr "columnas"
+
+# includes/class-ilustres-settings.php
+#: includes/class-ilustres-settings.php:55
+#| msgid "Configure the main settings of the Illustrious plugin"
+msgid "Configure the main settings of the illustrious plugin"
+msgstr "Configura los ajustes principales del plugin Ilustres"
+
+# includes/class-ilustres-admin.php:232
+#: includes/class-ilustres-admin.php:189
+msgid "CSV File"
+msgstr "Archivo CSV"
+
+# includes/class-ilustres-admin.php:258
+#: includes/class-ilustres-admin.php:211
+msgid "CSV format example"
+msgstr "Ejemplo de formato CSV"
+
+#: includes/class-ilustres-cpt.php:121 includes/class-ilustres-exporter.php:109
+#: templates/single-ilustre.php:48
+msgid "Date of birth"
+msgstr "Fecha de nacimiento"
+
+#: includes/class-ilustres-settings.php:26
+msgid "Default image"
+msgstr "Imagen por defecto"
+
+# includes/class-ilustres-public.php
+#: includes/class-ilustres-public.php:375
+msgid "Discover the life and work of the most illustrious people in history"
+msgstr "Descubre la vida y obra de las personas más ilustres de la historia"
+
+# includes/class-ilustres-settings.php
+#: includes/class-ilustres-settings.php:156
+msgid "Displays 6 illustrious per page"
+msgstr "Muestra 6 ilustres por página"
+
+# includes/class-ilustres-settings.php
+#: includes/class-ilustres-settings.php:138
+msgid "Displays all illustrious in grid format"
+msgstr "Muestra todos los ilustres en formato cuadrícula"
+
+# includes/class-ilustres-settings.php
+#: includes/class-ilustres-settings.php:150
+msgid "Displays only illustrious from a specific category"
+msgstr "Muestra solo ilustres de una categoría específica"
+
+# includes/class-ilustres-settings.php
+#: includes/class-ilustres-settings.php:144
+msgid "Displays the illustrious in list format"
+msgstr "Muestra los ilustres en formato lista"
+
+# includes/class-ilustres-cpt.php:
+#: includes/class-ilustres-cpt.php:53
+msgid "Edit category"
+msgstr "Editar categoría"
+
+# includes/class-ilustres-cpt.php:16
+#: includes/class-ilustres-cpt.php:16
+#| msgid "Edit Illustrious"
+msgid "Edit illustrious"
+msgstr "Editar ilustre"
+
+# includes/class-ilustres-cpt.php:
+#: includes/class-ilustres-cpt.php:76
+msgid "Edit tag"
+msgstr "Editar etiqueta"
+
+#. translators:
+#: includes/class-ilustres-admin.php:242
+msgid "Error code: %d"
+msgstr "Código de error: %d"
+
+# includes/class-ilustres-exporter.php:
+#: includes/class-ilustres-exporter.php:98
+msgid "Error creating the CSV file"
+msgstr "Error al crear el archivo CSV"
+
+# includes/class-ilustres-admin.php:283
+#. translators:
+#: includes/class-ilustres-admin.php:239
+#| msgid "Error uploading file."
+msgid "Error uploading file"
+msgstr "Error al subir el archivo"
+
+#. translators:
+#: includes/class-ilustres-admin.php:38 includes/class-ilustres-admin.php:40
+msgid "Export CSV"
+msgstr "Exportar CSV"
+
+# includes/class-ilustres-exporter.php:
+#: includes/class-ilustres-exporter.php:31
+#| msgid "Export Illustrious to CSV"
+msgid "Export illustrious to CSV"
+msgstr "Exportar Ilustres a CSV"
+
+# includes/class-ilustres-exporter.php:
+#: includes/class-ilustres-exporter.php:50
+msgid "Export to CSV"
+msgstr "Exportar a CSV"
+
+# includes/class-ilustres-exporter.php:
+#: includes/class-ilustres-exporter.php:38
+msgid "Filter by category"
+msgstr "Filtrar por categoría"
+
+#. translators:
+#: includes/class-ilustres-admin.php:283
+#| msgid "First lines of the file:"
+msgid "First lines of the file"
+msgstr "Primeras líneas del archivo"
+
+# includes/class-ilustres-settings.php
+#: includes/class-ilustres-settings.php:169
+msgid "for visits"
+msgstr "para visitas"
+
+# includes/class-ilustres-exporter.php:
+#: includes/class-ilustres-exporter.php:111
+msgid "General information"
+msgstr "Información general"
+
+#: includes/class-ilustres-settings.php:18
+msgid "General Settings"
+msgstr "Configuración general"
+
+#. Description of the plugin
+msgid ""
+"Gestiona personas ilustres con taxonomías, importación CSV y vistas "
+"personalizadas."
+msgstr ""
+"Gestiona personas ilustres con taxonomías, importación CSV y vistas "
+"personalizadas."
+
+#: includes/class-ilustres-public.php:278 templates/archive-ilustres.php:35
+msgid "Grid"
+msgstr "Cuadrícula"
+
+#: includes/class-ilustres-settings.php:166
+msgid "grid"
+msgstr "cuadrícula"
+
+# includes/class-ilustres-settings.php
+#: includes/class-ilustres-settings.php:44
+msgid "Grid columns"
+msgstr "Columnas en cuadrícula"
+
+#. Author URI of the plugin
+msgid "https://profiles.wordpress.org/robertgallmar/"
+msgstr "https://profiles.wordpress.org/robertgallmar/"
+
+#. URI of the plugin
+msgid "https://www.laalpujarra.es/wordpress/plugins/"
+msgstr "https://www.laalpujarra.es/wordpress/plugins/"
+
+#: includes/class-ilustres-exporter.php:105
+msgid "ID"
+msgstr "ID"
+
+# includes/class-ilustres-cpt.php:11
+#: includes/class-ilustres-cpt.php:11 includes/class-ilustres-cpt.php:13
+#: includes/class-ilustres-dashboard-widget.php:203
+#: includes/class-ilustres-dashboard-widget.php:225
+msgid "Illustrious"
+msgstr "Ilustres"
+
+#: includes/class-ilustres-dashboard-widget.php:169
+msgid "Illustrious created"
+msgstr "Ilustres creados"
+
+# includes/class-ilustres-cpt.php:
+#: includes/class-ilustres-cpt.php:98
+msgid "Illustrious data"
+msgstr "Datos del ilustre"
+
+# includes/class-ilustres-cpt.php:12
+#: includes/class-ilustres-cpt.php:12
+#: includes/class-ilustres-dashboard-widget.php:181
+msgid "Illustrious one"
+msgstr "Ilustres"
+
+# includes/class-ilustres-cpt.php:
+#: includes/class-ilustres-cpt.php:126
+msgid "Illustrious one image"
+msgstr "Imagen del ilustre"
+
+# includes/archive-ilustres.php
+#: templates/archive-ilustres.php:17
+msgid "Illustrious People"
+msgstr "Personas ilustres"
+
+#: includes/class-ilustres-settings.php:35
+msgid "Illustrious per page"
+msgstr "Ilustres por página"
+
+#. translators:
+#: includes/class-ilustres-admin.php:14
+msgid "Illustrius settings"
+msgstr "Configuración de ilustres"
+
+#. Name of the plugin
+msgid "Ilustres"
+msgstr "Ilustres"
+
+#: includes/class-ilustres-admin.php:152
+msgid "Ilustrous settings"
+msgstr "Configuración de ilustres"
+
+#: includes/class-ilustres-dashboard-widget.php:26
+msgid "Ilustrous Statistics"
+msgstr "Estadísticas de ilustres"
+
+# includes/class-ilustres-settings.php
+#: includes/class-ilustres-settings.php:80
+msgid "Image to be shown when an illustrious person has no assigned image"
+msgstr "Imagen que se mostrará cuando un ilustre no tenga imagen asignada"
+
+#: includes/class-ilustres-exporter.php:110
+msgid "Image URL"
+msgstr "URL de la imagen"
+
+#. translators:
+#: includes/class-ilustres-admin.php:26 includes/class-ilustres-admin.php:28
+#: includes/class-ilustres-admin.php:207
+#: includes/class-ilustres-dashboard-widget.php:243
+msgid "Import CSV"
+msgstr "Importar CSV"
+
+# includes/class-ilustres-admin.php:223
+#: includes/class-ilustres-admin.php:181
+#| msgid "Import ilustres from CSV"
+msgid "Import illustrious from CSV"
+msgstr "Importar Ilustres desde CSV"
+
+#. %1$d = number of created items, %2$d = number of updated items, %3$d = number of errors
+#: includes/class-ilustres-admin.php:262
+#, php-format
+#| msgid "Import: %1$d creates, %2$d updated, %3$d errors"
+msgid "Import: %1$d created, %2$d updated, %3$d errors"
+msgstr "Importación: %1$d creados, %2$d actualizados, %3$d errores"
+
+#: includes/class-ilustres-public.php:279 templates/archive-ilustres.php:36
+msgid "List"
+msgstr "Lista"
+
+#: includes/class-ilustres-settings.php:166
+msgid "list"
+msgstr "lista"
+
+#: includes/class-ilustres-dashboard-widget.php:199
+msgid "Most used categories"
+msgstr "Categorías más usadas"
+
+#: includes/class-ilustres-dashboard-widget.php:177
+msgid "Most visited illustrious"
+msgstr "Ilustres más visitados"
+
+# includes/class-ilustres-exporter.php:
+#: includes/class-ilustres-exporter.php:106
+msgid "Name"
+msgstr "Nombre"
+
+# includes/class-ilustres-cpt.php:
+#: includes/class-ilustres-cpt.php:56
+msgid "New category name"
+msgstr "Nombre de nueva categoría"
+
+# includes/class-ilustres-cpt.php:17
+#: includes/class-ilustres-cpt.php:17
+#| msgid "New illustrious"
+msgid "New illustrious one"
+msgstr "Nuevo ilustre"
+
+# includes/class-ilustres-cpt.php:
+#: includes/class-ilustres-cpt.php:79
+msgid "New tag name"
+msgstr "Nombre de nueva etiqueta"
+
+# includes/class-ilustres-public.php
+#: includes/class-ilustres-public.php:333 templates/archive-ilustres.php:80
+msgid "Next"
+msgstr "Siguiente"
+
+# includes/class-ilustres-dashboard-widget.php:
+#: includes/class-ilustres-dashboard-widget.php:214
+msgid "No categories have been created yet"
+msgstr "No hay categorías creadas"
+
+# includes/class-ilustres-dashboard-widget.php:
+#: includes/class-ilustres-dashboard-widget.php:236
+msgid "No cities data available"
+msgstr "No hay datos de poblaciones"
+
+# includes/class-ilustres-cpt.php:20
+#: includes/class-ilustres-cpt.php:20 includes/class-ilustres-public.php:319
+#: templates/archive-ilustres.php:87
+#| msgid "No Illustrious found"
+msgid "No illustrious found"
+msgstr "No se encontraron ilustres"
+
+# includes/class-ilustres-dashboard-widget.php:
+#: includes/class-ilustres-dashboard-widget.php:192
+#| msgid "No illustrious have been created yet. "
+msgid "No illustrious have been created yet"
+msgstr "No hay ilustres creados aún"
+
+# includes/class-ilustres-cpt.php:21
+#: includes/class-ilustres-cpt.php:21
+#| msgid "No Illustrious in the trash"
+msgid "No illustrious in the trash"
+msgstr "No hay ilustres en la papelera"
+
+# includes/class-ilustres-settings.php
+#: includes/class-ilustres-settings.php:120
+msgid "Number of columns in the grid view"
+msgstr "Número de columnas en la vista de cuadrícula"
+
+# includes/class-ilustres-settings.php
+#: includes/class-ilustres-settings.php:101
+msgid "Number of illustrious people shown per page on the frontend"
+msgstr "Número de ilustres que se muestran por página en el frontend"
+
+# includes/class-ilustres-settings.php
+#: includes/class-ilustres-settings.php:167
+msgid "Number of illustrious per page"
+msgstr "Número de ilustres por página"
+
+# includes/class-ilustres-settings.php
+#: includes/class-ilustres-settings.php:166
+#: includes/class-ilustres-settings.php:169
+#: includes/class-ilustres-settings.php:170
+msgid "or"
+msgstr "o"
+
+# #-#-#-#-#  catalog.po (Ilustres 1.0)  #-#-#-#-#
+# includes/class-ilustres-cpt.php:51
+# #-#-#-#-#  catalog.po (Ilustres 1.0)  #-#-#-#-#
+# includes/class-ilustres-cpt.php:
+#: includes/class-ilustres-cpt.php:51 includes/class-ilustres-cpt.php:52
+msgid "Parent category"
+msgstr "Categoría padre"
+
+#: includes/class-ilustres-cpt.php:115
+msgid "Place of birth (city)"
+msgstr "Lugar de nacimiento (ciudad)"
+
+#. translators:
+#: includes/class-ilustres-admin.php:271
+#| msgid "Possible causes:"
+msgid "Possible causes"
+msgstr "Posibles causas"
+
+# includes/class-ilustres-public.php
+#: includes/class-ilustres-public.php:332 templates/archive-ilustres.php:79
+msgid "Previous"
+msgstr "Anterior"
+
+#. Author of the plugin
+msgid "Roberto Gallego"
+msgstr "Roberto Gallego"
+
+# includes/class-ilustres-admin.php:199
+#. translators:
+#: includes/class-ilustres-admin.php:158
+msgid "Save changes"
+msgstr "Guardar cambios"
+
+# includes/class-ilustres-cpt.php:49
+#: includes/class-ilustres-cpt.php:49
+msgid "Search categories"
+msgstr "Buscar categorías"
+
+# includes/class-ilustres-cpt.php:19
+#: includes/class-ilustres-cpt.php:19
+#| msgid "Search Illustrious"
+msgid "Search illustrious"
+msgstr "Buscar ilustres"
+
+# includes/class-ilustres-cpt.php:
+#: includes/class-ilustres-cpt.php:74
+msgid "Search tags"
+msgstr "Buscar etiquetas"
+
+# includes/class-ilustres-admin.php:273
+#. translators:
+#: includes/class-ilustres-admin.php:227
+#: includes/class-ilustres-exporter.php:59
+msgid "Security error"
+msgstr "Error de seguridad"
+
+#: includes/class-ilustres-admin.php:92
+msgid "Select default image"
+msgstr "Seleccionar imagen por defecto"
+
+#: includes/class-ilustres-admin.php:72 includes/class-ilustres-cpt.php:128
+#: includes/class-ilustres-settings.php:72
+msgid "Select image"
+msgstr "Seleccionar imagen"
+
+#. translators:
+#: includes/class-ilustres-admin.php:16
+msgid "Settings"
+msgstr "Ajustes"
+
+# includes/class-ilustres-settings.php
+#: includes/class-ilustres-settings.php:158
+msgid "Shortcode ordered by visits"
+msgstr "Shortcode ordenado por visitas"
+
+# includes/class-ilustres-settings.php
+#: includes/class-ilustres-settings.php:152
+msgid "Shortcode with custom number"
+msgstr "Shortcode con número personalizado"
+
+# includes/class-ilustres-settings.php
+#: includes/class-ilustres-settings.php:140
+msgid "Shortcode with list view"
+msgstr "Shortcode con vista de lista"
+
+# includes/class-ilustres-settings.php
+#: includes/class-ilustres-settings.php:146
+msgid "Shortcode with specific category"
+msgstr "Shortcode con categoría específica"
+
+#: includes/class-ilustres-exporter.php:107
+msgid "Slug"
+msgstr "Slug"
+
+# includes/class-ilustres-settings.php
+#: includes/class-ilustres-settings.php:162
+msgid "Sorts the illustrious by number of visits (descending)"
+msgstr "Ordena los ilustres por número de visitas (descendente)"
+
+#: includes/class-ilustres-cpt.php:73
+msgid "Tag"
+msgstr "Etiqueta"
+
+#: includes/class-ilustres-cpt.php:72 includes/class-ilustres-cpt.php:80
+#: includes/class-ilustres-exporter.php:113 templates/single-ilustre.php:60
+msgid "Tags"
+msgstr "Etiquetas"
+
+#. translators:
+#: includes/class-ilustres-admin.php:250
+#| msgid "Temporary file not found."
+msgid "Temporary file not found"
+msgstr "Archivo temporal no encontrado"
+
+#. translators:
+#: includes/class-ilustres-admin.php:274
+msgid "The CSV file does not have the correct format"
+msgstr "El archivo CSV no tiene el formato correcto"
+
+# includes/class-ilustres-admin.php:237
+#: includes/class-ilustres-admin.php:192
+msgid "The CSV file must have the following columns"
+msgstr "El archivo CSV debe tener las siguientes columnas"
+
+#. translators:
+#: includes/class-ilustres-admin.php:278
+msgid "The file must be saved as UTF-8"
+msgstr "El archivo debe guardarse como UTF-8"
+
+#. translators:
+#: includes/class-ilustres-admin.php:276
+msgid "The headers do not match the required ones"
+msgstr "Las cabeceras no coinciden con las requeridas"
+
+# includes/class-ilustres-cpt.php:
+#: includes/class-ilustres-cpt.php:54
+msgid "Update category"
+msgstr "Actualizar categoría"
+
+# includes/class-ilustres-admin.php:245
+#: includes/class-ilustres-admin.php:197
+msgid "Update existing"
+msgstr "Actualizar existentes"
+
+# includes/class-ilustres-admin.php:249
+#: includes/class-ilustres-admin.php:200
+msgid "Update illustrous if they already exist (by name)"
+msgstr "Actualizar ilustres si ya existen (por nombre)"
+
+# includes/class-ilustres-cpt.php:
+#: includes/class-ilustres-cpt.php:77
+msgid "Update tag"
+msgstr "Actualizar etiqueta"
+
+#: includes/class-ilustres-exporter.php:115
+msgid "URL"
+msgstr "URL"
+
+# includes/class-ilustres-settings.php
+#: includes/class-ilustres-settings.php:132
+msgid "Use these shortcodes to display the illustrious on any page or post"
+msgstr ""
+"Utiliza estos shortcodes para mostrar los ilustres en cualquier página o "
+"entrada"
+
+#: includes/class-ilustres-dashboard-widget.php:242
+#| msgid "View all ilustres"
+msgid "View all illustrious"
+msgstr "Ver todos los ilustres"
+
+# includes/class-ilustres-cpt.php:18
+#: includes/class-ilustres-cpt.php:18
+#| msgid "View Illustrious"
+msgid "View illustrious"
+msgstr "Ver ilustres"
+
+#. translators:
+#: includes/class-ilustres-admin.php:309
+#: includes/class-ilustres-dashboard-widget.php:181
+#: includes/class-ilustres-exporter.php:114
+msgid "Visits"
+msgstr "Visitas"
+
+# includes/class-ilustres-admin.php:278
+#. translators:
+#: includes/class-ilustres-admin.php:232
+#: includes/class-ilustres-exporter.php:63
+msgid "You do not have permission"
+msgstr "No tienes permisos"
+
+# includes/class-ilustres-admin.php:187 includes/ class-ilustres-admin.php:210
+#. translators:
+#: includes/class-ilustres-admin.php:146 includes/class-ilustres-admin.php:169
+#: includes/class-ilustres-exporter.php:18
+msgid "You do not have sufficient permissions"
+msgstr "No tienes permisos suficientes"
+
+#. translators:
+#: includes/class-ilustres-admin.php:280
+msgid "You must use commas as separators"
+msgstr "Debes usar comas como separadores"
